@@ -28,7 +28,7 @@ jobs:
       PSQL: psql -v ON_ERROR_STOP=1 -X -q -h localhost -U postgres -d postgres
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Stand in for the Supabase auth objects
         run: $PSQL -f sql/00-local-shim.sql
